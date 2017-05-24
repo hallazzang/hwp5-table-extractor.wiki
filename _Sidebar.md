@@ -1,3 +1,3 @@
 - [[Home]]
 - [[Hwp 파일의 구조]]
-    - [[FileHeader]]
+    - [[FileHeader 스트림]]
