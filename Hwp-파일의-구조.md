@@ -2,8 +2,9 @@
 
 ## Hwp 파일의 기본 구조
 
-Hwp 파일은 마이크로소프트의 [복합 파일(Compound File)](https://ko.wikipedia.org/wiki/복합_파일_이진_형식) 구조를 따른다.
-따라서 Hwp 파일 하나를 디렉토리로 생각할 수 있으며, 여기에는 디렉토리(앞으로 **스토리지(Storage)** 라고 부른다)와 파일(앞으로 **스트림(Stream)** 이라고 부른다)이 포함되어 있다.
+Hwp 파일은 마이크로소프트의 [복합 이진 파일(Compound Binary File)](https://en.wikipedia.org/wiki/Compound_File_Binary_Format) 구조를 따른다.
+이는 [OLE 파일](https://en.wikipedia.org/wiki/Object_Linking_and_Embedding)이라고도 불린다.
+이 구조에서 Hwp 파일 하나는 하나의 디렉토리로 생각할 수 있으며, 여기에는 디렉토리(앞으로 **스토리지(Storage)** 라고 부른다)와 파일(앞으로 **스트림(Stream)** 이라고 부른다)이 포함될 수 있다.
 이를 다이어그램으로 나타내면 다음과 같다(공식 문서에서 예시를 든 구조를 그대로 옮겨왔다).
 
 ```
