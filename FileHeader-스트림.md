@@ -39,4 +39,4 @@ FileHeader 스트림에는 Hwp 파일에 대한 정보가 들어간다.
 배포용 문서에는 `ViewText/SectionN` 스트림에 본문 데이터가 저장되니 기억해두자.
 
 이어서 나타나는 스트림인 `DocInfo`, `BodyText/SectionN`에는 데이터가 레코드 형식으로 저장되어 있다.
-자세한 내용은 [[DocInfo]]에서 계속 읽을 수 있다.
+자세한 내용은 [[DocInfo 스트림]]에서 계속 읽을 수 있다.
